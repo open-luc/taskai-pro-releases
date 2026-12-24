@@ -1,7 +1,7 @@
 {
- "version": "1.2.0",
- "code": 3,
- "notes": "TaskAI Pro 1.2.0, the new name for Tasks and Lists.\n\n- A details box for tasks and list items\n- Sub-items in lists: tap an item, then Add sub-items or Put under\n- Checks for updates once a day and installs them from inside the app\n- Claude sees list changes about a second after you make them\n- Donate and Report a bug spots in Settings (coming soon)\n\nInstalls over Tasks and Lists 1.1.0 and keeps everything.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-1.2.0.apk",
- "size": 217752
+ "version": "1.3.0",
+ "code": 4,
+ "notes": "TaskAI Pro 1.3.0\n\n- Back up to Google Drive: Settings, Backup. Pick a file in your Drive once and it stays backed up by itself. Restore from the same screen.\n- Settings is a gear now\n- Changes from Claude show up much sooner, even with the app closed\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-1.3.0.apk",
+ "size": 221848
 }
