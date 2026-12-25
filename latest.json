@@ -1,7 +1,7 @@
 {
- "version": "2.5.0",
- "code": 14,
- "notes": "TaskAI Pro 2.5.0\n\n- You get a notification as soon as a new version is out, in the app and when it is closed, with a button to install it right away\n- You can turn that off in the settings, under Advanced\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-2.5.0.apk",
- "size": 859086
+ "version": "2.6.0",
+ "code": 15,
+ "notes": "TaskAI Pro 2.6.0\n\n- Today can be only your tasks: tap Hide next to your calendar events. The new View button at the top brings them back\n- Tasks as a list, a board with columns or a matrix of what is important and urgent. Hold a task to drag it to another column\n- All shows every task in one place, and you can group by day, folder, importance or alert\n- The calendar has a week, three days, a day by the hour and a list, next to the month. Tap an hour to add something there\n- Filters everywhere that work together: folders, dates, important, alerts, repeating, places and notes\n- Save a filter with its layout as a view of your own, one tap away at the top of Tasks\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-2.6.0.apk",
+ "size": 871374
 }
