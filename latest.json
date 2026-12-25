@@ -1,7 +1,7 @@
 {
- "version": "2.1.0",
- "code": 9,
- "notes": "TaskAI Pro 2.1.0\n\n- Slide a list item right to put it under the one above, or left to take it out again\n- Donate, in Settings, for anyone who wants to help keep the app going\n- Request a feature, next to reporting a bug\n- Undo after indenting no longer takes back what you typed next\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-2.1.0.apk",
- "size": 383117
+ "version": "2.3.0",
+ "code": 11,
+ "notes": "TaskAI Pro 2.3.0\n\n- A calendar tab, and events that show up in Google Calendar\n- An account, so your tasks and lists stay the same on your phone and the Mac app\n- Syncs again right away when the internet comes back\n- Undo works right after adding a task\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-2.3.0.apk",
+ "size": 415885
 }
