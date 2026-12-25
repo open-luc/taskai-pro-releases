@@ -1,7 +1,7 @@
 {
- "version": "2.3.0",
- "code": 11,
- "notes": "TaskAI Pro 2.3.0\n\n- A calendar tab, and events that show up in Google Calendar\n- An account, so your tasks and lists stay the same on your phone and the Mac app\n- Syncs again right away when the internet comes back\n- Undo works right after adding a task\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-2.3.0.apk",
+ "version": "2.3.1",
+ "code": 12,
+ "notes": "TaskAI Pro 2.3.1\n\n- New versions show up the moment they are published, with no wait\n- If a check for updates fails, it says so instead of saying you have the newest version\n\nAlso has everything in 2.3.0: the calendar tab, the account that keeps your phone and the Mac app the same, and the undo fix.\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-2.3.1.apk",
  "size": 415885
 }
