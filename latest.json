@@ -1,7 +1,7 @@
 {
- "version": "2.0.0",
- "code": 8,
- "notes": "TaskAI Pro 2.0.0\n\n- Tap plus and just write. No more choosing between a checklist and a note\n- Dashes, numbers, checkboxes and headings in one list, and you can change them all at once\n- Hide ticked items with one tap\n- A cross deletes the item you are on, with undo\n- Drag, indent and sort lines\n- Archive, trash, copies and sharing for lists\n- Home screen widgets\n- Swipe tasks and lists, and pick light or dark\n- Dark grey app icon\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-2.0.0.apk",
+ "version": "2.1.0",
+ "code": 9,
+ "notes": "TaskAI Pro 2.1.0\n\n- Slide a list item right to put it under the one above, or left to take it out again\n- Donate, in Settings, for anyone who wants to help keep the app going\n- Request a feature, next to reporting a bug\n- Undo after indenting no longer takes back what you typed next\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-2.1.0.apk",
  "size": 383117
 }
