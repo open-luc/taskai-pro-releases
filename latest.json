@@ -1,7 +1,7 @@
 {
- "version": "2.3.1",
- "code": 12,
- "notes": "TaskAI Pro 2.3.1\n\n- New versions show up the moment they are published, with no wait\n- If a check for updates fails, it says so instead of saying you have the newest version\n\nAlso has everything in 2.3.0: the calendar tab, the account that keeps your phone and the Mac app the same, and the undo fix.\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-2.3.1.apk",
- "size": 415885
+ "version": "2.4.1",
+ "code": 13,
+ "notes": "TaskAI Pro 2.4.1\n\n- Your own alert sounds: 15 to pick from, any sound on your phone, or a file of your own. Vibration and volume for each kind of alert\n- Default reminders of any length, and several at once, for tasks, events and all-day events. Different for each folder or calendar if you want\n- A guide that turns on what your phone needs for alerts, one step at a time. You can skip any step\n- Snooze as long as you like, a second snooze button, quiet hours on the days you pick, and hold to turn off an alarm\n- An overview of your day, with your events in it\n- Any colour, six fonts, text size, spacing, tabs, swipes and widgets\n- A search that finds every setting, and an Advanced page\n- Your calendar now shows on the Mac, and what you change there comes back to your phone\n- Your account shows where you are signed in, can sign out another device, and lets you change your password or email\n- Report a bug or ask for a feature right from the app, without GitHub. Leave your email if you want an answer\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-2.4.1.apk",
+ "size": 859275
 }
