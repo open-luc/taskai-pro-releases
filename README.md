@@ -34,7 +34,7 @@ Tap plus and just write. TaskAI Pro keeps your tasks, lists, notes and calendar 
 <td valign="top"><b>Your calendar, too.</b> Google Calendar next to your tasks, by month, week or day.</td>
 <td valign="top"><b>Lists with a look.</b> Folders, colours and icons, in three views.</td>
 <td valign="top"><b>On your home screen.</b> Tick things off without opening the app.</td>
-<td valign="top"><b>Light, dark or black.</b> With twelve ready-made looks, or your own.</td>
+<td valign="top"><b>Light, dark or black.</b> With sixteen ready-made looks, or your own.</td>
 </tr>
 </table>
 
