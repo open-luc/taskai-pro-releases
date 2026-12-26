@@ -1,7 +1,7 @@
 {
- "version": "3.2.0",
- "notes": "- New: \"Show me around\". A guide that takes you through a practice copy of the app, with made-up tasks to add, tick, move and set alerts on. Nothing in it touches your own tasks. It is in Settings, and at the first start\n- You can also pick one part of it, like alerts or lists\n- When you set a reminder and the app does not open at login, it now says that it can't remind you while it is closed, and offers to turn that on. At most once a week, and you can tell it to stop asking",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/mac/TaskAI-Pro-3.2.0.json",
- "size": 1608752,
- "sig": "MR/qUHTbw3Bgdlz2GwFcTK3I0/XHwJYEz4GbZP+g+PakoIK92GDmhryI1kWyTwWDKNMu8/OJdC8ZM7GsxM9pZdpkdXyIehiePvahVPbrKT5TPvIP8Sx4b89S2tBHype/dXpCWITXzyGUBm/4EnM6zmu1OxDzpmmUQ22yTgC3OW6Ajw8afKSyVIrNcnsE3T/rYNSBKqD+ZDRI0QNc0lBLEZb7pwijLpCjBf+eB4Jq4r02So8ex+iwZQ+pKnqIC2iOYKucrs8WafO5rpOzeRMMXZK95bz5knaOm3zW9TxRDxVkKbZvDnV1ZQnO3Cpysyg8V93ng3yUqwXNVdwJ1bZUeNXF67hOP1XP8pdHJTBuhDZ8sNNmJjRpfiqu3VNaXc6HhLZEQtZyvP7nDqBGQMH3JZOVyCUhon2va2dMxU5t1Jo4UAKJIL4YUhhPmiH2pGGZhjqFDwuSIDAAIoutUMwfYHckSvSmiAKyKhLNkpUXJc365exofPgCqvCoW1Rof+N1dVD1Kd2MpD0b7sLU3iuneHNgIYmeLckO9Liv2p1SlXtc83Wanqhn2GjCyVgBhN1bIXMbc/LOveL1/zaDIrHKUpRp3M0YPjZ2/V5WuTBxGtXlZNtTcbD2hK9vwpIK43WoTHFRQgTO3tUY86m6gDZsUXK79FO8SPMVer+CX79qWQ0="
+ "version": "3.2.1",
+ "notes": "- In a list, what you ticked off now sits at the bottom of the window, always in the same place. Click it to fold it away\n- Small changes to go with the new phone version: what you ask Gemini for reaches your lists sooner and more often",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/mac/TaskAI-Pro-3.2.1.json",
+ "size": 1610673,
+ "sig": "fWkVGw9Vhb1Ct6Q5Rq61swTBZ28u55GAUkcisdsKYQwln2af4mLpkPhqZ1I8YNrZVge2sPosCTvUKrXuNR2sATQ5dBa7tyRrbmJa5GiiLw5G9JZcajrrKKL66SH82TuC4CoFfcqkV96P+BpD76DFV6YsxXCOkzO6zbt4Z9wqs+BSy/hpLJYHUvpITSyAypLx25n5rWK5eVXNE1s9P2GsRzlU/+YQAZEnThA7DLJB8gkygg689MiqZFb3awvPuEQzmO49NrY4tCBfeMkDR9DPAjG2y0Ev+ynwlBhUZy/kUqqz8pYBcIh5dU20vqR8U2AFsG5mtAfJsVOD+nJtUXQVVXsCwnnzCxUt4FHGJL4HW+H+t7UjqDtSMFGRbN4TzkQK85W32dpWYeKJSiWnzEugB7vq4kTnQMPZLSD/LzCEs7ZbD+JLxUdX4HSGzfUOUBoqlKwaxVS5iJR1OTXmK7Z6JpdxRogPCQUqQHHphoeBBh0ap2xSgVj6gyQOaFNXPrPKHIDQC5oi+1M7VkgP+qUqvwAXDSijM5z1aMGtFadhFLVfQ9VUszf8C7qVUdgvvR16DZr6lnk17EyFudpG6rTe209yFF3dGi8a3ouMZZrvUa/bDFyL/0KSCQ/hJT+x+D4S0F3/IHjHKB+fpV1LahADXN/iD0Ld7+6bB/h3LekyUOY="
 }

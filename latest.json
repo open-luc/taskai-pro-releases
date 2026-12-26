@@ -1,7 +1,7 @@
 {
- "version": "3.2.0",
- "code": 19,
- "notes": "TaskAI Pro 3.2.0\n\n- New: \"Show me around\". A guide that takes you through a practice copy of the app, with made-up tasks to add, tick, swipe and set alerts on. Nothing in it touches your own tasks. It is in Settings, and at the first start\n- You can also pick one part of it, like alerts or lists\n- When you set an alarm or a reminder and a permission for it is off, the app now says what won't work and takes you through turning it on\n- Not now is fine: it asks again another day, and you can tell it to stop asking\n- The page for alerts and Today also show it when the next reminder can't reach you\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.2.0.apk",
+ "version": "3.2.1",
+ "code": 20,
+ "notes": "TaskAI Pro 3.2.1\n\n- In a list, what you ticked off now sits at the bottom of the screen, always in the same place. Tap it to fold it away\n- Gemini: something for a list now also arrives when Gemini leaves out the app's name, like \"Batteries (Amazon shopping list)\"\n- What you ask Gemini for shows up sooner. The app looks the moment you open it, and hears of a change in your calendar right away\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.2.1.apk",
  "size": 928866
 }
