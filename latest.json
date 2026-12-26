@@ -1,7 +1,7 @@
 {
- "version": "3.3.0",
- "code": 21,
- "notes": "TaskAI Pro 3.3.0\n\n- Photos: on a task, on a line of a list, or on the list itself. They go to your other devices too, with an account\n- Links show the title and picture of their page under them. You can turn that off in the settings for lists\n- The app opens on Upcoming, with today at the top, and \"Today\" is now \"Today only\". Pick another first page in Settings\n- The month view makes today stand out\n- A layout of its own for when you turn the phone sideways\n- Sixteen ready-made looks that really differ\n- The guide goes on by itself with a sound, has a progress bar, and you do every step yourself\n- Alerts use the app's own sounds, unless you picked one\n- Gemini: more ways of wording are understood. Copy the new instructions once: Settings, Connected apps, Gemini. They name your lists, so it stops asking where things go\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.3.0.apk",
+ "version": "3.3.1",
+ "code": 22,
+ "notes": "TaskAI Pro 3.3.1\n\n- What you ask Gemini or Claude for with the app closed now goes on to your other devices as soon as the phone has it. Before, it could sit on the phone until you opened the app: when the phone was asleep, saving its battery, or had no internet for a moment\n- Opening the app: it could wait up to three minutes before it synced, if the internet was very quick or just missing at that moment. Not any more\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.3.1.apk",
  "size": 949407
 }
