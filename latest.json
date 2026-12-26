@@ -1,7 +1,7 @@
 {
- "version": "3.0.0",
- "code": 16,
- "notes": "TaskAI Pro 3.0.0\n\n- A new look, light and dark, with twelve ready-made looks\n- Type a time: 123 becomes 1:23 PM. Or turn a wheel, or tap the hour and the minutes\n- Several alerts on one task, each of its own kind, with ready-made sets\n- \"Stay\" is now Persistent. The three kinds are also low, medium and high priority\n- Tap the arrows in New task to set everything before you add it\n- Upcoming shows today and the days after it in one list\n- Your own order for the bar at the bottom, your own first page, Search at the top, swipes between pages\n- Backup is automatic with an account, with a copy of each of the last 14 days\n- Ways back in if you lose your password, your email or your phone\n- Settings, Claude: let it in directly, and its changes show up right away\n- Fixed: a second reminder had no sound on Android 16, and a change could take away a waiting alert\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.0.0.apk",
- "size": 904142
+ "version": "3.1.0",
+ "code": 17,
+ "notes": "TaskAI Pro 3.1.0\n\n- Gemini can add tasks, reminders and list items for you. Set it up once in Settings, Connected apps\n- Settings are sorted anew, under names you can find, and each row shows how it is set\n- The first start walks you through every permission, one at a time. Settings has it too, under Permissions\n- A white and gold app icon, next to the dark one: Settings, Appearance\n- What reaches the app a little late still reminds you, and says when it was due\n- Fixed: the X and Back did nothing in the guide for permissions\n- Fixed: parts of the Repeat page, the settings search and a list's menu covered each other\n- The strip with the clock now goes dark along with the page when something opens\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.1.0.apk",
+ "size": 916578
 }
