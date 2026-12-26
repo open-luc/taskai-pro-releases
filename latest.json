@@ -1,7 +1,7 @@
 {
- "version": "3.1.0",
- "code": 17,
- "notes": "TaskAI Pro 3.1.0\n\n- Gemini can add tasks, reminders and list items for you. Set it up once in Settings, Connected apps\n- Settings are sorted anew, under names you can find, and each row shows how it is set\n- The first start walks you through every permission, one at a time. Settings has it too, under Permissions\n- A white and gold app icon, next to the dark one: Settings, Appearance\n- What reaches the app a little late still reminds you, and says when it was due\n- Fixed: the X and Back did nothing in the guide for permissions\n- Fixed: parts of the Repeat page, the settings search and a list's menu covered each other\n- The strip with the clock now goes dark along with the page when something opens\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.1.0.apk",
+ "version": "3.1.1",
+ "code": 18,
+ "notes": "TaskAI Pro 3.1.1\n\n- Fixed: what you add with Gemini now arrives right away, also with Settings, a page or a text field open. Before, it could wait until you closed that\n- The same goes for changes from your other devices and from Claude. What you are typing stays as it is\n- \"Priority 2\" or \"high priority\" in what Gemini writes now sets how loud the reminder is\n- \"Check now\" on the Gemini page keeps looking for a while, and works again\n- If something from Gemini can't be read, the app says so once\n- The phone looks for new things sooner after you leave the app\n- A quick second tap no longer presses a button on a page that is still sliding in\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.1.1.apk",
  "size": 916578
 }
