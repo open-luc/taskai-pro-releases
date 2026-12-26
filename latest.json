@@ -1,7 +1,7 @@
 {
- "version": "3.2.1",
- "code": 20,
- "notes": "TaskAI Pro 3.2.1\n\n- In a list, what you ticked off now sits at the bottom of the screen, always in the same place. Tap it to fold it away\n- Gemini: something for a list now also arrives when Gemini leaves out the app's name, like \"Batteries (Amazon shopping list)\"\n- What you ask Gemini for shows up sooner. The app looks the moment you open it, and hears of a change in your calendar right away\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.2.1.apk",
- "size": 928866
+ "version": "3.3.0",
+ "code": 21,
+ "notes": "TaskAI Pro 3.3.0\n\n- Photos: on a task, on a line of a list, or on the list itself. They go to your other devices too, with an account\n- Links show the title and picture of their page under them. You can turn that off in the settings for lists\n- The app opens on Upcoming, with today at the top, and \"Today\" is now \"Today only\". Pick another first page in Settings\n- The month view makes today stand out\n- A layout of its own for when you turn the phone sideways\n- Sixteen ready-made looks that really differ\n- The guide goes on by itself with a sound, has a progress bar, and you do every step yourself\n- Alerts use the app's own sounds, unless you picked one\n- Gemini: more ways of wording are understood. Copy the new instructions once: Settings, Connected apps, Gemini. They name your lists, so it stops asking where things go\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.3.0.apk",
+ "size": 949407
 }
