@@ -1,7 +1,7 @@
 {
- "version": "3.3.1",
- "notes": "- Goes with the new phone version: what you ask Gemini or Claude for while the app on your phone is closed now shows up here as soon as the phone has it, not only once you open it there\n- Nothing else changed on the Mac",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/mac/TaskAI-Pro-3.3.1.json",
- "size": 1652500,
- "sig": "CgLRc/zmT133UxzdygOqD//7mwjUw6Lg9TRX57blMCs5CVJLfVIouR0emkWobv0tSbRlzbRf4iehdOr2YC6/Ih96GVClVTnNoa+TR3Ne4tM+UA6br63BtGYutWXIa6K8O5SP3MuH5q7namTm+q0i1nYZ+auNgbZ3ZHOKUYrkxipfHQ0aTJzc528fKwxHAAYQ3+PBwcbgcpSJZrbPy/nQRllCAEbelUyD88ZqvA1fq6oSSubrjMkceMR+YlvEC1cCjzzgqE5GzpRAzlpR1uWO9jvgLKnce2pVAKNrwcEZp2OouddMNY/6KDFe4cvbysWh+gsrcN8ClBwHvxNzU24XEfzAOOJdNXpqaqZ3J2vExdCu45f6GcS/vSyvaU/z/UEJVYxj1zDzHcokm2hW1p5WmHZSQurCQfNQnQwFKM0nl2LSzLfa3zfd7/IGbOgj03U21i9mbuhS8P7AWE43XAJpj9VEN1NIOtdYg1l9MeyEKyTZDf6bq5xLF3Agub0RHMDFBX6HwUOK8mCEUxUYcNcaopQe5wZU0BWsRxfIKMkpIaz1RUGECwXSsqf1+chFmMoWIzJiLi/sqFAfmFMM+UMSxNA1mn86xLLfJI4m5bcY5TUOGiZyqNPFWEwpDJuJ3R8xgvpmyXV+jewPRRUDdSxXxRCwqNbRW3Te2rlaflHtJWs="
+ "version": "3.4.0",
+ "notes": "- Claude, instantly, in every chat: add TaskAI Pro to Claude once, and what you ask for is in the app a second later. The steps are in Settings, Connected apps, Claude\n- Deleting your account: other devices that are still signed in now stop at once, so nothing of yours goes back to the server",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/mac/TaskAI-Pro-3.4.0.json",
+ "size": 1654909,
+ "sig": "LTsBOVIMTxFtHZzy4DdwKCoS91UYYCifxc8uPmHGbkpecD0Co3B1Ius4UmAM7ZiNeB/wRtL+bym78b5vLqg78wIdnFhORR5fSjnnxG/MklAwpIJN41ZViCdeyo6w1ZDMq7VmGgwkYXsLhjXIqYVzoBcVsl3ybkkEhTRT0dfnAX4uPBrJuDMEWvRWXaltu0nDDCTISwwQSpM+QwoPBFa8Zmx7gaE9Hv5xdTLgSSChppdXYvfl2VVQNvqKYBveRXAvSQjBMZ4eWk8UH5rFOMwiPA/l+n5hZB3XmZ0brNLaf6JZ2jDAjG4VRGtTMavZi7XwA0CqWeZK6Ns/sBkh7wKurpiJnb9hej/Vjemk4h0+GtDEaV/che3tTNNhaaaQ/1WyOZnEiTRH48TmUs1l67igWkhY9p1lYYpOdoxI42GC0RtZVLf8W42UNLvSgqnAgdFE2aG7adLhhV2m4expAMzAiN1Bq2P4Qdwkiy6PMQXCreIhGb0GjNzcwICzpPX6JbHzJrSNvz+YI3f3r0Xt/altthsAizWIc51z4Cj3EvRj+dMY/Iu4/IlRklbdshu3IluG2y63AQJISNXhwCnGMUjQ3WcdS8reEbKmsbyjGHHTxxJKQxDAjeenAGzjiXoDr9rp6dY6o08IZK5x2fOJapj38l6ZiqiWKNvVZuyVpbtW88U="
 }

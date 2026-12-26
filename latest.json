@@ -1,7 +1,7 @@
 {
- "version": "3.3.1",
- "code": 22,
- "notes": "TaskAI Pro 3.3.1\n\n- What you ask Gemini or Claude for with the app closed now goes on to your other devices as soon as the phone has it. Before, it could sit on the phone until you opened the app: when the phone was asleep, saving its battery, or had no internet for a moment\n- Opening the app: it could wait up to three minutes before it synced, if the internet was very quick or just missing at that moment. Not any more\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.3.1.apk",
+ "version": "3.4.0",
+ "code": 23,
+ "notes": "TaskAI Pro 3.4.0\n\n- Claude, instantly, in every chat: add TaskAI Pro to Claude once, and what you ask for is in the app a second later. The steps are in Settings, Connected apps, Claude\n- The copy of your lists in your Google Calendar no longer holds the key for Claude\n- Deleting your account: other devices that are still signed in now stop at once, so nothing of yours goes back to the server\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.4.0.apk",
  "size": 949407
 }
