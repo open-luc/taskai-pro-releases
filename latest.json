@@ -1,7 +1,7 @@
 {
- "version": "2.6.0",
- "code": 15,
- "notes": "TaskAI Pro 2.6.0\n\n- Today can be only your tasks: tap Hide next to your calendar events. The new View button at the top brings them back\n- Tasks as a list, a board with columns or a matrix of what is important and urgent. Hold a task to drag it to another column\n- All shows every task in one place, and you can group by day, folder, importance or alert\n- The calendar has a week, three days, a day by the hour and a list, next to the month. Tap an hour to add something there\n- Filters everywhere that work together: folders, dates, important, alerts, repeating, places and notes\n- Save a filter with its layout as a view of your own, one tap away at the top of Tasks\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-2.6.0.apk",
- "size": 871374
+ "version": "3.0.0",
+ "code": 16,
+ "notes": "TaskAI Pro 3.0.0\n\n- A new look, light and dark, with twelve ready-made looks to choose from\n- Set a time by typing it: 123 becomes 1:23 PM. Or turn a wheel, or tap the hour and the minutes. The app remembers which way you like\n- Several alerts on one task or event, each of its own kind: a pop up at 1:00, a persistent one at 1:05 and an alarm at 1:30. Ready-made sets are one tap away\n- \"Stay\" is now called Persistent. The three kinds also count as low, medium and high priority\n- Set everything before you add a task or event: tap the arrows at the top of New task, or swipe it up\n- Upcoming shows today and the days after it in one list, with a row of days at the top\n- Put the bar at the bottom in your own order, choose what the app opens with, and find Search at the top. Swipe sideways for the next page\n- Backup is automatic with an account, and your phone also keeps a copy of each of the last 14 days to go back to\n- Lost your password, your email or your phone? Settings, Account has a way back in for each\n- Claude can get a way in of its own, so what it changes shows up within a second or two while the app is open. Switch it on in Settings, Claude\n- Fixed on Android 16: a second reminder made no sound, and an alarm did not light up the screen while another reminder was open\n- Fixed: an alert that was waiting, ringing or snoozed could disappear after a change in the app\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.0.0.apk",
+ "size": 904142
 }
