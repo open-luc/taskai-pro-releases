@@ -1,7 +1,7 @@
 {
- "version": "3.4.1",
- "code": 24,
- "notes": "TaskAI Pro 3.4.1\n\n- The privacy policy now opens from the app: Settings, About, Privacy policy\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.4.1.apk",
- "size": 949407
+ "version": "3.5.0",
+ "code": 25,
+ "notes": "TaskAI Pro 3.5.0\n\n- When Claude, Gemini or another app adds something, a notification says who it was and what they added\n- The daily overview opens a page with your whole day, and one for tomorrow\n- Screenshots with a bug report or an idea, when you are signed in\n- Tap the empty space under a list to start a new line\n- Lists that didn't change for a while can wait under Older lists: tap the button with the sliders on Lists\n- Shorter instructions for Gemini that it can save. If you already gave it the old ones, replace them: Settings, Connected apps, Gemini\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.5.0.apk",
+ "size": 957599
 }

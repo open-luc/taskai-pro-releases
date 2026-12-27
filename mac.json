@@ -1,7 +1,7 @@
 {
- "version": "3.4.1",
- "notes": "- The privacy policy now opens from the app: Settings, About, Privacy policy",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/mac/TaskAI-Pro-3.4.1.json",
- "size": 1655068,
- "sig": "i4cM5+4UmgZTTM9lwsCEpjuVrdROtIX3Dom7kSaRqWnPuPUQxib1cJ6+4ygmttqGRmMxj6zW+R4LUnVBCiO1wr76+ClMohCMjEnvOsETPpK/+yN7ZqK8jMY5YdzyQ5aTMbTDePgLrl706HgPYuQCzQtG1F1yLzgJiHy58XJlUbBzlisvljpaOZCtbRIaK2Ki7gjx1cFMjY+E244AKBqmWRBdXHCB6HxXBIEiDUIpip3vM5ULKIicOHIB7cFExhCNRxpZpAlUoFH4lIBcXjgjVvkITAYeLEQvsfVdvUTAjXaiJbxRO7Tpby0tLa1+LNKh2Bjae+bqDGxRPtMxpJOHwODC/ozrC26JQJ2g1tk/NMqqO9Xx4kYArUW7Hjt/u+WNYPN3N3L64WPFvrXePYl0obOHEMf1JmjgDHWPMAL60Esg/OHJ4nuYYaRxROh58//j7W9GW7YHtrcVrqbD0alWHHd5swY0dt865DgQPxR8PpeZKdpWbXI78PpdW5F0uRLetdsIKWGJggaK65Wp5apLGURyzI4/kVMSR8wxorMBzTjUv+6p+r191qxBnCRpE6Xrt6G8qZzCnVMCRUm4bTtjJp6oSz0X9b74JzCXmotas0NMMjVa9HXQerbq5jNZJOYZl1EWJ1oiWePAXqbOajgDBi8HQYAru+mBFVMiPNAIZR8="
+ "version": "3.5.0",
+ "notes": "- When Claude, Gemini or another app adds something, a card says who it was and what they added\n- The daily overview opens a page with your whole day, and one for tomorrow\n- Screenshots with a bug report or an idea: pick them, paste them or drop them in, when you are signed in\n- Click the empty space under a list to start a new line\n- Lists that didn't change for a while can wait under Older lists: click the button with the sliders on Lists\n- The empty part of a list no longer lights up under the mouse\n- Shorter instructions for Gemini that it can save: Settings, Connected apps, Gemini",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/mac/TaskAI-Pro-3.5.0.json",
+ "size": 1668565,
+ "sig": "bH14WYesOnL6j1wR0myGx5TnCyIBIQpC6Wdd6qRjQiyqUdYIg8m5fHIwJaaqhBbrCUNuC6cyxUT00EzoA90v0oWIYIKulrTJRoUABMIqwUHlLbHfRSDSS+25//hulYjUJVz/DfddC5VrG3/+KwjM5dkHQ7dWVihs5mp04BmVoHQQgzbhAV3HzEnPOZnEMmMvogjipqedoBNcAAWrPqb0kKAzw9wNx7/RVrgB0511JH6if9I4J6MBklxzE5qSfzB3gCQNMp1pfeEiHqIbTfqLezlF/ChiSmXFRGDNj5v6wRE9i1UG0lFT9YjMJB8Un5MVAm6aimnpFM1A3IX1Irk22JmWcqqI9q68EQU2p5RO49QDU/vxiVt8W+xPtGEHUbLIR5hyspYO/zpy8pt7pvigbv9rm/eLd5nFqw2HWKU0A9nj+JPQgRlBHwJN/sG91weiXHytS2jtItnVAeZ8kGzOnofjliP+nshlsSLv2mzrd94T5KmI0h8Sr6CEsxXuUUixnHt1F2O1dfF/m+kgl0pooPsWtC+V/+enF+3tHhYPYQCXOpMTVjM1vG58+p+Dt6FJ5zihWhxcxo5X4lVmN3BE147s/uZDSTELK8jYMQVW6fS1OqdRvuwp2GUMmG+AbzAtQIP7Q6kArBqZkMTfgEDn8zXN4IMnWHsSq9FYXfWuFvg="
 }
