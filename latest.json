@@ -1,7 +1,7 @@
 {
- "version": "3.4.0",
- "code": 23,
- "notes": "TaskAI Pro 3.4.0\n\n- Claude, instantly, in every chat: add TaskAI Pro to Claude once, and what you ask for is in the app a second later. The steps are in Settings, Connected apps, Claude\n- The copy of your lists in your Google Calendar no longer holds the key for Claude\n- Deleting your account: other devices that are still signed in now stop at once, so nothing of yours goes back to the server\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.4.0.apk",
+ "version": "3.4.1",
+ "code": 24,
+ "notes": "TaskAI Pro 3.4.1\n\n- The privacy policy now opens from the app: Settings, About, Privacy policy\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.4.1.apk",
  "size": 949407
 }
