@@ -1,6 +1,6 @@
 # TaskAI Pro privacy policy
 
-This is the privacy policy of TaskAI Pro, an app for Android and the Mac, made by open-luc. Last changed: December 26, 2026.
+This is the privacy policy of TaskAI Pro, an app for Android and the Mac, made by open-luc. Last changed: December 27, 2026.
 
 **In short:** what you write stays on your device, unless you make an account to have it on your phone and your Mac. You don't need an account. There are no ads, and nothing tracks you.
 
@@ -33,7 +33,7 @@ What is in your Google account falls under [Google's privacy policy](https://pol
 
 The version from GitHub asks GitHub every few minutes whether there is a newer one, so it can tell you right away. You can turn that off in the settings, under Updates. GitHub then sees your internet address, as any website does. The version from Google Play leaves updates to Google Play.
 
-If you report a bug or ask for a feature, the report holds what you wrote, the version of the app and of Android or macOS, the kind of device, and your email address if you filled it in to get an answer. It goes over an encrypted connection to the app's database at Firebase, where only the maker of the app can read it. The maker deletes it once it is dealt with. You can also send it on GitHub instead, and everyone can read it there. None of your tasks or lists are in it.
+If you report a bug or ask for a feature, the report holds what you wrote, the version of the app and of Android or macOS, the kind of device, your email address if you filled it in to get an answer, and the screenshots you added, if any. Adding screenshots needs an account, so nobody can fill the database with pictures. It goes over an encrypted connection to the app's database at Firebase, where only the maker of the app can read it. The maker deletes it once it is dealt with. You can also send it on GitHub instead, and everyone can read it there. None of your tasks or lists are in it.
 
 ## Nothing is sold or passed on
 
