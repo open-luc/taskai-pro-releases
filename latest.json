@@ -1,7 +1,7 @@
 {
- "version": "3.5.0",
- "code": 25,
- "notes": "TaskAI Pro 3.5.0\n\n- When Claude, Gemini or another app adds something, a notification says who it was and what they added\n- The daily overview opens a page with your whole day, and one for tomorrow\n- Screenshots with a bug report or an idea, when you are signed in\n- Tap the empty space under a list to start a new line\n- Lists that didn't change for a while can wait under Older lists: tap the button with the sliders on Lists\n- Shorter instructions for Gemini that it can save. If you already gave it the old ones, replace them: Settings, Connected apps, Gemini\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.5.0.apk",
+ "version": "3.6.0",
+ "code": 26,
+ "notes": "TaskAI Pro 3.6.0\n\n- A Pop up now stays in your notifications until you swipe it away, not just for a minute\n- A Persistent alert can't be swiped away: it stays until you deal with it\n- Ticked lines are hidden in every list, also in lists from Google Keep. Tap Ticked at the bottom of a list to see them, or change it for all in Settings, Lists\n- The plus button on Tasks, Calendar and Lists asks what to add: a task, an event or a list. To have it back the way it was: Settings, Tabs and start page, Bottom bar\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-3.6.0.apk",
  "size": 957599
 }
