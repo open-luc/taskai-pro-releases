@@ -1,7 +1,7 @@
 {
- "version": "4.0.0",
- "code": 28,
- "notes": "TaskAI Pro 4.0.0\n\nRedrawn from scratch: clean, calm and quick.\n\n- Planner: tasks and calendar in one tab. The month fills the screen with names on every day. Tasks without a date wait under today\n- Subtasks show under their task\n- Habits: streaks by day or week, amounts, counters and a year view\n- Lists: large cards, tags, bigger photos, print, and a button that keeps the screen on\n- Snooze an alarm and pick how it comes back: pop up, persistent or alarm. A silenced alarm stays in your notifications\n- Seven widgets, and New task in the quick settings\n- Photos no longer vanish when you use the app on two devices\n- Claude can log habits and send you an alert\n- A tip now and then. Turn them off in Settings, Tips\n\nThe folder Home is now part of Personal.\n\nKeeps everything you have.",
- "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-4.0.0.apk",
+ "version": "4.0.1",
+ "code": 29,
+ "notes": "TaskAI Pro 4.0.1\n\nClaude can reach you right away now.\n\n- Ask Claude to tell you when something is done. This phone shows it or rings at once, also when the app is closed. Say how loud: pop up, persistent or alarm\n- What Claude changes lands in your account even when all your devices are off\n- Fixed: a change from Claude could get lost when a device had been off for a while\n- Fixed: one line that was gone from a list stopped Claude from ticking the others\n\nKeeps everything you have.",
+ "url": "https://raw.githubusercontent.com/open-luc/taskai-pro-releases/main/apk/TaskAI-Pro-4.0.1.apk",
  "size": 1588176
 }
